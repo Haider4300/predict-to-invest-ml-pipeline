@@ -1,0 +1,13 @@
+MLR Model Performance Summary
+=============================
+R2 Score (Test): 0.8987
+MAE (Test): $6,961.48
+MSE (Test): $82,010,363.04
+RMSE (Test): $9,055.96
+
+Coefficients:
+R&D Spend: $0.8056
+Administration: $-0.0688
+Marketing Spend: $0.0299
+
+Top Feature: R&D Spend (strongest predictor)
