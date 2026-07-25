@@ -1,6 +1,6 @@
 # Predict to Invest: MLR Pipeline for Startup Profitability
 
-**Author:** Ali Haider (AI-Engineer)
+**Author:** Ali Haider (AI Engineer)
 
 ---
 
